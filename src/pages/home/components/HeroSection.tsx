@@ -1,11 +1,15 @@
-import { useEffect, useState } from 'react';
-import ParticleCanvas from '@/components/feature/ParticleCanvas';
-import { FiDownload } from 'react-icons/fi';
+import { useEffect, useState } from "react";
+import ParticleCanvas from "@/components/feature/ParticleCanvas";
+import { FiDownload } from "react-icons/fi";
 
-const roles = ['Full Stack Engineer', 'Backend Developer', 'Frontend Developer'];
+const roles = [
+  "AI Full Stack Engineer",
+  "Backend Developer",
+  "Frontend Developer",
+];
 
 function TypeWriter({ words }: { words: string[] }) {
-  const [displayed, setDisplayed] = useState('');
+  const [displayed, setDisplayed] = useState("");
   const [wordIndex, setWordIndex] = useState(0);
   const [deleting, setDeleting] = useState(false);
 
@@ -22,7 +26,7 @@ function TypeWriter({ words }: { words: string[] }) {
         } else {
           const next = word.slice(0, displayed.length - 1);
           setDisplayed(next);
-          if (next === '') {
+          if (next === "") {
             setDeleting(false);
             setWordIndex((index) => (index + 1) % words.length);
           }
@@ -46,7 +50,10 @@ function TypeWriter({ words }: { words: string[] }) {
 
 export default function HeroSection() {
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section
+      id="home"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+    >
       <div className="absolute inset-0 bg-gradient-to-b from-background-950 via-background-900 to-background-950" />
       <ParticleCanvas />
 
@@ -67,7 +74,9 @@ export default function HeroSection() {
           </div>
 
           <p className="scroll-animate scroll-animate-delay-3 text-base md:text-lg text-foreground-600 max-w-2xl mx-auto mb-10 leading-relaxed">
-            I craft scalable, high-performance web applications that transform complex ideas into elegant, user-friendly digital experiences.
+            I build scalable full-stack web applications and AI-powered products
+            that turn complex ideas into smart, user-friendly digital
+            experiences.
           </p>
 
           <div className="scroll-animate scroll-animate-delay-4 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -75,14 +84,16 @@ export default function HeroSection() {
               href="#projects"
               onClick={(e) => {
                 e.preventDefault();
-                document.querySelector('#projects')?.scrollIntoView({ behavior: 'smooth' });
+                document
+                  .querySelector("#projects")
+                  ?.scrollIntoView({ behavior: "smooth" });
               }}
               className="px-8 py-3.5 text-sm font-semibold bg-primary-500 text-background-950 rounded-xl hover:bg-primary-600 transition-all hover:scale-105 whitespace-nowrap"
             >
               View My Work
             </a>
             <a
-              href="/doc/Nitesh-Gupta-Resume(Full Stack Developer).pdf"
+              href="/doc/Nitesh_Gupta_Resume_AI_FullStack_Engineer.pdf"
               target="_blank"
               className="px-8 py-3.5 text-sm font-semibold border border-foreground-700/30 text-foreground-700 rounded-xl hover:border-primary-400 hover:text-primary-400 transition-all whitespace-nowrap inline flex items=center gap-1"
               download
@@ -99,7 +110,9 @@ export default function HeroSection() {
           href="#about"
           onClick={(e) => {
             e.preventDefault();
-            document.querySelector('#about')?.scrollIntoView({ behavior: 'smooth' });
+            document
+              .querySelector("#about")
+              ?.scrollIntoView({ behavior: "smooth" });
           }}
           className="text-foreground-600 hover:text-primary-400 transition-colors"
           aria-label="Scroll down"
