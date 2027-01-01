@@ -15,8 +15,62 @@ import SocialMediaImg from "../assets/images/social-media.webp";
 import WeatherImg from "../assets/images/weather.png";
 import WorkflowImg from "../assets/images/workflow-img.png";
 import UcoCollectionImg from "../assets/images/UCO-collection.png";
+import ChatbotImg from "../assets/images/chatbot.png";
 
 export const projects: Project[] = [
+  {
+    id: "ai-conversational-chatbot",
+    title: "AI Conversational Chatbot & LLM Workflow",
+    duration: "Dec 2026 - Dec 2026",
+    company: "Personal Project",
+    tech: [
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "Streamlit",
+      "SQLite",
+      "LLM APIs",
+      "State Management",
+      "Prompt Engineering",
+    ],
+    description:
+      "An LLM-powered conversational chatbot built using LangChain and LangGraph, featuring stateful conversation management, persistent chat history, multi-threaded sessions and real-time response streaming through an interactive Streamlit interface.",
+    image: ChatbotImg,
+    featured: true,
+    role: "AI / Backend Developer",
+    overview: `
+    The AI Conversational Chatbot is designed to provide context-aware interactions using Large Language Models (LLMs) integrated through LangChain and LangGraph.
+
+    The application uses LangGraph to orchestrate the conversation workflow and maintain state across multiple interactions, allowing users to continue conversations with their previous context.
+
+    LangChain handles message formatting and LLM integration, while LangGraph manages workflow execution, conversation state and thread-based interactions.
+
+    The chatbot provides an interactive Streamlit interface with real-time response streaming, allowing users to view generated responses progressively instead of waiting for the complete output.
+
+    SQLite is integrated to persist conversation checkpoints and chat metadata, enabling users to create new conversations, switch between existing chats and access previously stored conversation history.
+
+    The overall objective is to build a modular and stateful LLM application with persistent memory, efficient conversation management and an interactive user experience.
+  `,
+    features: [
+      "LLM integration using LangChain",
+      "Stateful conversation workflow using LangGraph",
+      "Context-aware multi-turn conversations",
+      "Multi-threaded chat session management",
+      "Persistent conversation history using SQLite",
+      "Real-time LLM response streaming",
+      "Dynamic conversation title generation",
+      "New chat creation and conversation switching",
+    ],
+    outcomes: [
+      { label: "Workflow Architecture", value: "Stateful" },
+      { label: "Conversation Management", value: "Multi-Threaded" },
+      { label: "Conversation Persistence", value: "SQLite" },
+      { label: "Response Generation", value: "Streaming" },
+      { label: "Workflow Orchestration", value: "LangGraph" },
+    ],
+    live: "",
+    github: "",
+  },
   {
     id: "uco-collection",
     title: "UCO Collection & Management Platform",
@@ -340,6 +394,36 @@ export const projects: Project[] = [
     github: "",
   },
   {
+    id: "coursePlatform",
+    title: "Online Learning & Course",
+    duration: "Dec 2023 - Feb 2024",
+    company: "Glasier Inc.",
+    tech: ["Nest.js", "RestAPI", "TypeScript", "MongoDB", "JWT", "Socket.io"],
+    description:
+      "A comprehensive online learning platform for discovering, purchasing, and completing courses with structured modules, video lessons, assessments, progress tracking, and digital certification.",
+    image: CourseImg,
+    featured: false,
+    role: "Backend Developer",
+    overview:
+      "The Online Learning Platform is a complete e-learning solution that enables users to discover courses, register and make payments, follow structured learning paths, complete video lessons, take module and final assessments, and earn certificates upon successful course completion. The platform includes a powerful administrative portal where administrators can create and manage courses, organize content into modules and video lessons, review and approve courses, and monitor learner activity. Real-time course progress tracking provides users and administrators with visibility into learning progress and completion status.",
+    features: [
+      "Browse and search available courses based on relevant categories and requirements",
+      "Admins can create courses, organize content into modules, and add video-based lessons",
+      "Review and approve courses before making them available to learners",
+      "Track course, module, and lesson completion with real-time progress updates",
+      "Automatically generate certificates for learners who successfully complete the required course criteria",
+      "Integrated payment workflows for course registration and purchases",
+    ],
+    outcomes: [
+      { label: "courses", value: "Custom" },
+      { label: "Digital Certification", value: "100%" },
+      { label: "Learning Modules", value: "8+" },
+      { label: "Course Progress", value: "Real-Time" },
+    ],
+    live: "",
+    github: "",
+  },
+  {
     id: "educationManagement",
     title: "University & Education Management SaaS Platform",
     duration: "Mar 2023 - Sep 2023",
@@ -439,36 +523,6 @@ export const projects: Project[] = [
       { label: "Digital Application", value: "100%" },
       { label: "Verification Workflows", value: "3+" },
       { label: "Identity & Data Handling", value: "Secure" },
-    ],
-    live: "",
-    github: "",
-  },
-  {
-    id: "coursePlatform",
-    title: "Online Learning & Course",
-    duration: "Dec 2023 - Feb 2024",
-    company: "Glasier Inc.",
-    tech: ["Nest.js", "RestAPI", "TypeScript", "MongoDB", "JWT", "Socket.io"],
-    description:
-      "A comprehensive online learning platform for discovering, purchasing, and completing courses with structured modules, video lessons, assessments, progress tracking, and digital certification.",
-    image: CourseImg,
-    featured: false,
-    role: "Backend Developer",
-    overview:
-      "The Online Learning Platform is a complete e-learning solution that enables users to discover courses, register and make payments, follow structured learning paths, complete video lessons, take module and final assessments, and earn certificates upon successful course completion. The platform includes a powerful administrative portal where administrators can create and manage courses, organize content into modules and video lessons, review and approve courses, and monitor learner activity. Real-time course progress tracking provides users and administrators with visibility into learning progress and completion status.",
-    features: [
-      "Browse and search available courses based on relevant categories and requirements",
-      "Admins can create courses, organize content into modules, and add video-based lessons",
-      "Review and approve courses before making them available to learners",
-      "Track course, module, and lesson completion with real-time progress updates",
-      "Automatically generate certificates for learners who successfully complete the required course criteria",
-      "Integrated payment workflows for course registration and purchases",
-    ],
-    outcomes: [
-      { label: "courses", value: "Custom" },
-      { label: "Digital Certification", value: "100%" },
-      { label: "Learning Modules", value: "8+" },
-      { label: "Course Progress", value: "Real-Time" },
     ],
     live: "",
     github: "",
